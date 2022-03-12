@@ -48,3 +48,6 @@ https://www.ti.com/solution/battery-pack-ebike-escooter-light-electric-vehicle-l
 
 Hardware considerations for BLDC ebike
 https://www.ti.com/lit/an/slva642b/slva642b.pdf?ts=1647100858860&ref_url=https%253A%252F%252Fwww.ti.com%252Fsolution%252Felectric-bike%253Fvariantid%253D18246%2526subsystemid%253D19536
+
+Sensorless BLDC control
+https://www.allaboutcircuits.com/technical-articles/sensorless-brushless-dc-bldc-motor-control/
