@@ -3,6 +3,7 @@
 ### Tour de France
 Design an ebike system for a future electrically assisted Tour de France. Constraints like maximum multiplication of cyclist effort would keep the human factor, but allow for a shorter race duration over the same course.
 Weight, energy density, power output, energy output planning, form factor, reliability would all be important considerations.
+The best power output strategy should depend on optimal conditions for human output over long durations (even effort is likely optimal), and focusing on situations where the output energy of the assist system will result in the largest reduction in stage time.
 ### Tour de France - hidden device
 Although not a practical application, it could be an interesting design exercise to create an electrical assistance system that is hidden from detection within a UCI legal road bike.
 ### Tour de Mars
