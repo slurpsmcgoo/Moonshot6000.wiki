@@ -37,6 +37,6 @@ https://neptjournal.com/upload-images/(42)B-3723.pdf
 Designing a Solar Cell Battery Charger
 https://www.analog.com/en/technical-articles/designing-a-solar-cell-battery-charger.html
 
-Reference designs for ebike electronics - Texas Instruments
+Reference designs for ebike electronics - Texas Instruments: really good resource for the electronic system design
 https://www.ti.com/solution/electric-bike
 
