@@ -26,6 +26,9 @@ https://www.uci.org/regulations/3MyLDDrwJCJJ0BGGOFzOat
 NASA systems engineering handbook
 https://www.nasa.gov/sites/default/files/atoms/files/nasa_systems_engineering_handbook_0.pdf
 
+Intro to optimization
+https://laurentlessard.com/teaching/524-intro-to-optimization/
+
 ## Electronics stuff
 System design for a solar powered electric vehicle charging station for workplaces
 https://www.sciencedirect.com/science/article/pii/S0306261916300988
