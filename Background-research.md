@@ -19,6 +19,9 @@ https://www.ul.com/services/e-bikes-certification-testing-ul-2849
 ebike laws wikipedia
 https://en.wikipedia.org/wiki/Electric_bicycle_laws
 
+UCI bike regulations (governing body for Tour de France, etc)
+https://www.uci.org/regulations/3MyLDDrwJCJJ0BGGOFzOat
+
 ## System engineering stuff
 NASA systems engineering handbook
 https://www.nasa.gov/sites/default/files/atoms/files/nasa_systems_engineering_handbook_0.pdf
