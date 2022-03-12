@@ -25,3 +25,18 @@ https://www.uci.org/regulations/3MyLDDrwJCJJ0BGGOFzOat
 ## System engineering stuff
 NASA systems engineering handbook
 https://www.nasa.gov/sites/default/files/atoms/files/nasa_systems_engineering_handbook_0.pdf
+
+## Electronics stuff
+System design for a solar powered electric vehicle charging station for workplaces
+https://www.sciencedirect.com/science/article/pii/S0306261916300988
+
+Design and Development of Solar Charging System for Electric Vehicles: An
+Initiative to Achieve Green Campus 
+https://neptjournal.com/upload-images/(42)B-3723.pdf
+
+Designing a Solar Cell Battery Charger
+https://www.analog.com/en/technical-articles/designing-a-solar-cell-battery-charger.html
+
+Reference designs for ebike electronics - Texas Instruments
+https://www.ti.com/solution/electric-bike
+
