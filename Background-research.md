@@ -40,3 +40,5 @@ https://www.analog.com/en/technical-articles/designing-a-solar-cell-battery-char
 Reference designs for ebike electronics - Texas Instruments: really good resource for the electronic system design
 https://www.ti.com/solution/electric-bike
 
+Reference design for ebike battery pack: 
+https://www.ti.com/solution/battery-pack-ebike-escooter-light-electric-vehicle-lev
