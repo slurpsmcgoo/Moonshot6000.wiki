@@ -21,6 +21,7 @@ https://en.wikipedia.org/wiki/Electric_bicycle_laws
 
 UCI bike regulations (governing body for Tour de France, etc)
 https://www.uci.org/regulations/3MyLDDrwJCJJ0BGGOFzOat
+UCI technical rules: https://assets.ctfassets.net/761l7gh5x5an/7s1ma6mVAVlFwi8rRgy0Iw/1bef531dd9e9f534c34ff016c68e3c72/Clarification_Guide_of_the_UCI_Technical_Regulation_-_20211005_-_ENG.pdf
 
 ## System engineering stuff
 NASA systems engineering handbook
