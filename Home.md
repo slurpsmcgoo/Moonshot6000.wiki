@@ -1,7 +1,4 @@
 # Welcome to the ebike wiki!
-
-## ebike is a design exercise with the following prompt:
-
 ## Planning and building an electrically assisted pedal bike:
 	• Make and write down your own assumptions on the product level requirements
 	• Provide guidelines and/ or examples to manage cost versus technical capabilities
