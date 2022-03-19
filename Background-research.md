@@ -52,3 +52,7 @@ https://www.ti.com/lit/an/slva642b/slva642b.pdf?ts=1647100858860&ref_url=https%2
 
 Sensorless BLDC control
 https://www.allaboutcircuits.com/technical-articles/sensorless-brushless-dc-bldc-motor-control/
+
+## Space stuff
+Lunar battery requirements 2008
+https://ntrs.nasa.gov/api/citations/20130013133/downloads/20130013133.pdf#:~:text=Lunar%20EVA%20Suit%20Power%20Preliminary%20Power%20Requirements%3A%20Human,145%20W%20average%20and%20233%20W%20peak%20power
