@@ -56,3 +56,6 @@ https://www.allaboutcircuits.com/technical-articles/sensorless-brushless-dc-bldc
 ## Space stuff
 Lunar battery requirements 2008
 https://ntrs.nasa.gov/api/citations/20130013133/downloads/20130013133.pdf#:~:text=Lunar%20EVA%20Suit%20Power%20Preliminary%20Power%20Requirements%3A%20Human,145%20W%20average%20and%20233%20W%20peak%20power
+
+Carbon dioxide removal
+https://www.nasa.gov/sites/default/files/atoms/files/co2_technical_brief_ochmo.pdf
